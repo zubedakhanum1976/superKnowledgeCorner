@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A suite of AI-powered creative tools. Edit photos, get virtual style advice, generate eBay listings, create thumbnails, summarize videos, and more.">
+    <title>Super Knowledge Corner: AI-Powered Creative Tools</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://aistudiocdn.com/react-image-crop@^11.0.10/dist/ReactCrop.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-blue': '#1e40af',
+              'brand-blue-light': '#2563eb',
+              'gov-blue': '#005ea2',
+              'gov-blue-dark': '#003e73',
+              'gov-yellow-light': '#fff1d2',
+              'gov-yellow': '#fdb81e',
+              'gov-border': '#aeb0b5',
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react/jsx-runtime": "https://aistudiocdn.com/react@^19.2.0/jsx-runtime.js",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0",
+    "react-image-crop": "https://aistudiocdn.com/react-image-crop@^11.0.10",
+    "firebase/app": "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js",
+    "firebase/firestore": "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.5.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^6.25.1"
+  }
+}
+</script>
+  <script>
+    // Define process.env for browser environment to fix Google Sign-In
+    if (typeof window.process === 'undefined') {
+      window.process = { env: {} };
+    }
+    window.process.env.GOOGLE_CLIENT_ID = '538275509099-hn65p57g74hn51dol3fh74bq8ohevfdo.apps.googleusercontent.com';
+  </script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <!-- Add Babel for in-browser JSX/TSX transformation -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+  <body class="bg-gray-900">
+    <div id="root"></div>
+    <!-- Change script type to text/babel to be processed by Babel -->
+    <script type="text/babel" data-type="module" src="/index.tsx"></script>
+  </body>
+</html>
